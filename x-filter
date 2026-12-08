@@ -14,3 +14,6 @@ x.com##a[data-testid="premium-signup-tab"]
 x.com##aside[aria-label="Subscribe to Premium"]
 x.com##section.rounded-2xl:has-text(Subscribe to Premium)
 x.com##section.rounded-2xl:has-text(Who to follow)
+
+x.com##aside[aria-label="Subscribe to Premium"]
+x.com##section.rounded-2xl:has-text(Subscribe to Premium)
