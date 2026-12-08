@@ -1,0 +1,16 @@
+! X - left nav
+x.com##a[href="/i/connect_people"]
+x.com##a[data-testid="AppTabBar_Follow_Link"]
+x.com##a[href="/i/chat"]
+x.com##a[data-testid="AppTabBar_DirectMessage_Link"]
+x.com##a[href="/i/calls"]
+x.com##a[data-testid="AppTabBar_Calls_Link"]
+x.com##a[aria-label="Grok"]
+x.com##a[aria-label="Creator Studio"]
+x.com##a[aria-label="Articles"]
+x.com##a[data-testid="premium-signup-tab"]
+
+! X - right sidebar
+x.com##aside[aria-label="Subscribe to Premium"]
+x.com##section.rounded-2xl:has-text(Subscribe to Premium)
+x.com##section.rounded-2xl:has-text(Who to follow)
